@@ -267,7 +267,7 @@ export default function PrivacyPolicyPage() {
               </h2>
               <p className="text-white/80 leading-relaxed">
                 Our services are not directed to individuals under the age of
-                18. We do not knowingly collect personal information from
+                13. We do not knowingly collect personal information from
                 children. If you become aware that a child has provided us with
                 personal information, please contact us, and we will take steps
                 to delete such information.
