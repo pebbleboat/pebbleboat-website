@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
 import { GradientBackground } from "@/app/shared";
@@ -243,7 +244,42 @@ export default function TermsOfServicePage() {
 
             <section>
               <h2 className="text-2xl font-bold mb-4 text-white">
-                13. Contact Information
+                13. Mobile Applications
+              </h2>
+              <ul className="list-disc list-inside text-white/80 ml-4 space-y-2">
+                <li>
+                  These Terms of Service also apply to all mobile applications
+                  and games published by Pebbleboat (including on Google Play).
+                </li>
+                <li>
+                  Our mobile applications are licensed for personal,
+                  non-commercial use only. You may not reverse engineer,
+                  decompile, redistribute, or tamper with our apps or
+                  advertisements.
+                </li>
+                <li>
+                  Our mobile applications may display third-party advertisements
+                  (such as Google AdMob) as described in our{" "}
+                  <Link
+                    href="/privacy-policy"
+                    className="text-[#84a7b1] hover:underline"
+                  >
+                    Privacy Policy
+                  </Link>
+                  .
+                </li>
+                <li>
+                  Our mobile applications are provided on an &ldquo;as is&rdquo;
+                  and &ldquo;as available&rdquo; basis, and Pebbleboat may
+                  update, modify, or discontinue features or content at any time
+                  without notice.
+                </li>
+              </ul>
+            </section>
+
+            <section>
+              <h2 className="text-2xl font-bold mb-4 text-white">
+                14. Contact Information
               </h2>
               <p className="text-white/80 leading-relaxed">
                 If you have any questions about these Terms of Service, please
