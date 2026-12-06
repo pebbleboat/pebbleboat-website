@@ -176,7 +176,82 @@ export default function PrivacyPolicyPage() {
 
             <section>
               <h2 className="text-2xl font-bold mb-4 text-white">
-                8. Third-Party Links
+                8. Mobile Applications &amp; Third-Party Advertising (Google AdMob)
+              </h2>
+              <div className="space-y-4">
+                <p className="text-white/80 leading-relaxed">
+                  Our mobile applications (including{" "}
+                  <strong className="text-white font-semibold">
+                    Vectra: Arrow Puzzle
+                  </strong>
+                  ) use{" "}
+                  <strong className="text-white font-semibold">
+                    Google AdMob
+                  </strong>{" "}
+                  (provided by Google LLC) to display advertisements.
+                </p>
+                <div>
+                  <p className="text-white/80 leading-relaxed">
+                    Google AdMob and its third-party advertising partners may
+                    automatically collect and share certain data, including:
+                  </p>
+                  <ul className="list-disc list-inside text-white/80 ml-4 mt-2 space-y-1">
+                    <li>
+                      <strong className="text-white font-semibold">
+                        Advertising ID
+                      </strong>{" "}
+                      and other device identifiers
+                    </li>
+                    <li>
+                      <strong className="text-white font-semibold">
+                        Approximate location
+                      </strong>{" "}
+                      (derived from IP address)
+                    </li>
+                    <li>
+                      <strong className="text-white font-semibold">
+                        App interactions
+                      </strong>{" "}
+                      (such as ad impressions, views, and clicks)
+                    </li>
+                    <li>
+                      <strong className="text-white font-semibold">
+                        Crash logs and diagnostics
+                      </strong>{" "}
+                      (for ad performance, analytics, and fraud prevention)
+                    </li>
+                  </ul>
+                </div>
+                <p className="text-white/80 leading-relaxed">
+                  This data is used to serve, personalize (where consented), and
+                  measure ads, as well as to prevent fraud and abuse. Users in
+                  regions where consent is required (such as the EEA and UK) are
+                  presented with a consent prompt before ads are loaded, and any
+                  user can limit or reset their Advertising ID through their
+                  Android device settings (
+                  <strong className="text-white font-semibold">
+                    {"Settings -> Google -> Ads"}
+                  </strong>
+                  ).
+                </p>
+                <p className="text-white/80 leading-relaxed">
+                  For more information on how Google uses data, please review
+                  Google&apos;s Privacy &amp; Terms:{" "}
+                  <a
+                    href="https://policies.google.com/technologies/partner-sites"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#84a7b1] hover:underline break-all"
+                  >
+                    https://policies.google.com/technologies/partner-sites
+                  </a>
+                </p>
+              </div>
+            </section>
+
+            <section>
+              <h2 className="text-2xl font-bold mb-4 text-white">
+                9. Third-Party Links
               </h2>
               <p className="text-white/80 leading-relaxed">
                 Our website may contain links to third-party websites. We are
@@ -188,7 +263,7 @@ export default function PrivacyPolicyPage() {
 
             <section>
               <h2 className="text-2xl font-bold mb-4 text-white">
-                9. Children's Privacy
+                10. Children&apos;s Privacy
               </h2>
               <p className="text-white/80 leading-relaxed">
                 Our services are not directed to individuals under the age of
@@ -201,19 +276,19 @@ export default function PrivacyPolicyPage() {
 
             <section>
               <h2 className="text-2xl font-bold mb-4 text-white">
-                10. Changes to This Privacy Policy
+                11. Changes to This Privacy Policy
               </h2>
               <p className="text-white/80 leading-relaxed">
                 We may update our Privacy Policy from time to time. We will
                 notify you of any changes by posting the new Privacy Policy on
-                this page and updating the "Last updated" date. You are advised
+                this page and updating the &ldquo;Last updated&rdquo; date. You are advised
                 to review this Privacy Policy periodically for any changes.
               </p>
             </section>
 
             <section>
               <h2 className="text-2xl font-bold mb-4 text-white">
-                11. Contact Us
+                12. Contact Us
               </h2>
               <p className="text-white/80 leading-relaxed">
                 If you have any questions about this Privacy Policy, please
